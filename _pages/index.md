@@ -33,6 +33,8 @@ I was selected as one of Popular Science's <a href="https://www.popsci.com/scien
 ## Current Research Funding As Lead PI
 **NNSA PSAAP IV Focused Investigatory Center&nbsp;&nbsp;2025&ndash;2030**&nbsp;&nbsp; The Center for Information Geometric Mechanics and Optimization (CIGMO)
 
+**DOE SC EPSCoR State/National Laboratory Partnership&nbsp;&nbsp;2026&ndash;2030**&nbsp;&nbsp; Scalable, Mesh-Independent Algorithms for State Constraints via the Proximal Galerkin Method
+
 **A.P. Sloan Research Fellowship in Mathematics&nbsp;&nbsp;2025&ndash;2027**&nbsp;&nbsp;
 
 **DOE SC Early Career Research Program&nbsp;&nbsp;2023&ndash;2028**&nbsp;&nbsp; REASON-3D: Randomized, Entropic, Adaptive, and Scalable Optimization for Non-Intrusive Data-Driven Design
