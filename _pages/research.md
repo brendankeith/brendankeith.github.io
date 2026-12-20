@@ -8,9 +8,6 @@ toc: true
 toc_label: "Topic"
 toc_icon: "gear"
 ---
-**In the news:** Brown University published a press release on our SiMPL method for topology optimization, "[Faster topology optimization: An emerging industrial design technique gets a speed boost](https://www.brown.edu/news/2025-07-02/topology-optimization)" (July 2025). The underlying papers are listed on my [publications page](/publications/).
-{: .notice--info}
-
 <!-- <p style="text-align: justify">
 In order to bridge the gaps between observation, theory, and prediction, modern science has come to heavily rely on sophisticated computational methods.
 From simulating star formation to proton transport, from climate change and sea level rise to turbulence and combustion (not to mention turbulent combustion), and from structural design to the design of personalized treatment pathways in state-of-the-art medical practice, complex computer simulations are indispensable, regardless of scale.
