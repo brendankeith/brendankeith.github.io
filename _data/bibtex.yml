@@ -62,15 +62,25 @@ keith2026proximal: |
   }
 
 castillon2026proximal: |
-  @misc{castillon2026proximal,
+  @article{castillon2026proximal,
     title={Proximal {Galerkin} for Phase Field Fracture},
     author={Castill{\'o}n, Miguel and Khara, Biswajit and Dokken, J{\o}rgen S. and Surowiec, Thomas M. and Keith, Brendan and Bazilevs, Yuri},
+    journal={Computer Methods in Applied Mechanics and Engineering},
     year={2026},
+    note={Accepted},
     eprint={2604.26210},
     archivePrefix={arXiv},
     primaryClass={math.NA},
-    doi={10.48550/arXiv.2604.26210},
     url={https://arxiv.org/abs/2604.26210}
+  }
+
+lee2026proximal: |
+  @article{lee2026proximal,
+    title={Proximal {Galerkin} for Poroelastic Phase-Field Fracture},
+    author={Lee, Sanghyun and Keith, Brendan and Wick, Thomas},
+    journal={Computer Methods in Applied Mechanics and Engineering},
+    year={2026},
+    note={Accepted}
   }
 
 ern2026proximal: |
